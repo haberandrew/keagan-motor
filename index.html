@@ -1,0 +1,2976 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>EKM Motors - Premium Luxury Cars | Lebanon</title>
+    <meta name="description" content="E. Khawly Motors - Premium luxury and performance vehicles in Lebanon. Located on Dbayyeh Highway, we offer the finest selection of cars.">
+    
+    <!-- OpenGraph Meta Tags -->
+    <meta property="og:title" content="EKM Motors - Premium Car Dealership | Lebanon">
+    <meta property="og:description" content="Discover luxury and performance vehicles at EKM Motors, located on Dbayyeh Highway, Lebanon.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ekmmotors.com/og-image.jpg">
+    <meta property="og:url" content="https://ekmmotors.com">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="EKM Motors - Premium Car Dealership">
+    <meta name="twitter:description" content="Luxury cars, sports vehicles, and premium SUVs at EKM Motors, Lebanon">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'racing-red': '#ED1C24',
+                        'deep-black': '#0A0A0A',
+                        'charcoal': '#1A1A1A',
+                        'platinum': '#E5E5E5',
+                        'gold': '#D4AF37',
+                        'silver': '#C0C0C0',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.8s ease-out',
+                        'slide-up': 'slideUp 0.6s ease-out',
+                        'slide-in': 'slideIn 0.5s ease-out',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                        'modal-in': 'modalIn 0.3s ease-out',
+                        'stat-counter': 'statCounter 2s ease-out forwards',
+                        'text-glow': 'textGlow 3s ease-in-out infinite',
+                        'gradient-shift': 'gradientShift 8s ease infinite',
+                        'subtle-float': 'subtleFloat 8s ease-in-out infinite',
+                        'hero-text-fade': 'heroTextFade 0.8s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(30px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        slideIn: {
+                            '0%': { transform: 'translateX(-20px)', opacity: '0' },
+                            '100%': { transform: 'translateX(0)', opacity: '1' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        subtleFloat: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { boxShadow: '0 0 20px rgba(237, 28, 36, 0.3)' },
+                            '50%': { boxShadow: '0 0 40px rgba(237, 28, 36, 0.6)' },
+                        },
+                        modalIn: {
+                            '0%': { opacity: '0', transform: 'translateY(-20px) scale(0.95)' },
+                            '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+                        },
+                        statCounter: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        textGlow: {
+                            '0%, 100%': { textShadow: '0 0 10px rgba(237, 28, 36, 0.3)' },
+                            '50%': { textShadow: '0 0 20px rgba(237, 28, 36, 0.5)' },
+                        },
+                        gradientShift: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        heroTextFade: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    },
+                    backgroundImage: {
+                        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+                        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+                        'gradient-premium': 'linear-gradient(135deg, #0A0A0A 0%, #1A1A1A 50%, #0A0A0A 100%)',
+                        'gradient-gold': 'linear-gradient(135deg, #D4AF37 0%, #F4E4A6 50%, #D4AF37 100%)',
+                    },
+                    fontFamily: {
+                        'display': ['Plus Jakarta Sans', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    },
+                    screens: {
+                        'xs': '480px',
+                        'sm': '640px',
+                        'md': '768px',
+                        'lg': '1024px',
+                        'xl': '1280px',
+                        '2xl': '1536px',
+                    }
+                },
+            },
+        }
+    </script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Sanity Client Import -->
+    <script type="module">
+        import { createClient } from 'https://cdn.skypack.dev/@sanity/client';
+        window.createSanityClient = createClient;
+    </script>
+    
+    <style>
+        :root {
+            --racing-red: #ED1C24;
+            --deep-black: #0A0A0A;
+            --charcoal: #1A1A1A;
+            --light-gray: #F5F5F5;
+            --platinum: #E5E5E5;
+            --gold: #D4AF37;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0A0A;
+            color: #FFFFFF;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+        
+        /* Mobile-first responsive adjustments */
+        @media (max-width: 768px) {
+            .mobile-scale-text {
+                font-size: clamp(2rem, 8vw, 3.5rem) !important;
+                line-height: 1.1 !important;
+            }
+            
+            .mobile-scale-subtext {
+                font-size: clamp(1rem, 4vw, 1.25rem) !important;
+            }
+            
+            .mobile-padding {
+                padding-left: 1rem !important;
+                padding-right: 1rem !important;
+            }
+            
+            .mobile-stack {
+                flex-direction: column !important;
+            }
+            
+            .mobile-center {
+                text-align: center !important;
+            }
+            
+            .mobile-margin-bottom {
+                margin-bottom: 1.5rem !important;
+            }
+            
+            .mobile-full-width {
+                width: 100% !important;
+            }
+        }
+        
+        /* Smooth Scroll Behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #1A1A1A;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #ED1C24, #B30000);
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #FF2A32, #C30000);
+        }
+        
+        /* Enhanced Glass Effect */
+        .glass-effect {
+            background: rgba(26, 26, 26, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.36);
+        }
+        
+        .glass-effect-premium {
+            background: linear-gradient(135deg, rgba(26, 26, 26, 0.9), rgba(10, 10, 10, 0.9));
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+        }
+        
+        /* Button Hover Effects */
+        .btn-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(237, 28, 36, 0.3);
+        }
+        
+        .btn-hover:active {
+            transform: translateY(0);
+        }
+        
+        /* Card Hover Effects - Mobile Optimized */
+        .car-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            border: 1px solid transparent;
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .car-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            border-color: rgba(237, 28, 36, 0.2);
+        }
+        
+        .car-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #ED1C24, transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            border-radius: 8px 8px 0 0;
+        }
+        
+        .car-card:hover::before {
+            opacity: 1;
+        }
+        
+        /* Professional Badge Styles */
+        .stat-badge {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(237, 28, 36, 0.1));
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .stat-badge:hover {
+            transform: translateY(-5px) scale(1.02);
+            border-color: rgba(212, 175, 55, 0.3);
+            box-shadow: 0 12px 40px rgba(212, 175, 55, 0.15);
+        }
+        
+        /* Hero Section - Mobile Optimized */
+        .hero-section {
+            height: auto;
+            min-height: 100vh;
+            max-height: 120vh;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                height: auto;
+                min-height: 90vh;
+                padding-top: 80px;
+                padding-bottom: 40px;
+            }
+            
+            .hero-stats-container {
+                position: relative !important;
+                bottom: auto !important;
+                right: auto !important;
+                left: auto !important;
+                justify-content: center !important;
+                margin-top: 40px !important;
+                flex-wrap: wrap !important;
+                gap: 12px !important;
+                padding: 0 1rem !important;
+            }
+            
+            .hero-stats-container .stat-badge {
+                min-width: 120px !important;
+                padding: 1rem !important;
+                flex: 1 1 calc(50% - 12px) !important;
+                max-width: calc(50% - 12px) !important;
+            }
+            
+            .hero-content-container {
+                padding-top: 60px !important;
+                padding-bottom: 40px !important;
+            }
+        }
+        
+        /* Hero Stats Container - Mobile Optimized */
+        .hero-stats-container {
+            justify-content: center;
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            left: 40px;
+            z-index: 30;
+            display: flex;
+            gap: 16px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Hero Video Container */
+        .hero-video-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .hero-video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.7);
+        }
+        
+        /* Hero Content - Mobile Optimized */
+        .hero-content-container {
+            position: relative;
+            z-index: 20;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            padding: 2rem 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-content-container {
+                align-items: flex-start;
+                padding-top: 80px;
+                padding-bottom: 20px;
+            }
+            
+            .hero-text-content {
+                padding: 0 1rem !important;
+            }
+            
+            .hero-text-slide .flex-wrap {
+                justify-content: center !important;
+            }
+            
+            .hero-text-slide .flex-wrap a {
+                width: 100% !important;
+                max-width: 300px !important;
+                margin: 0.5rem auto !important;
+                padding: 1rem !important;
+            }
+        }
+        
+        .hero-text-content {
+            max-width: 2xl;
+            transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .hero-text-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.8s;
+            transform: translateY(0);
+        }
+        
+        .hero-text-slide.active {
+            opacity: 1;
+            visibility: visible;
+            position: relative;
+        }
+        
+        .hero-stats-slide {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.8s;
+        }
+        
+        .hero-stats-slide.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Enhanced Car Image Gallery with Auto-slideshow */
+        .car-gallery {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .gallery-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        
+        .gallery-image.active {
+            opacity: 1;
+            position: relative;
+        }
+        
+        /* Enhanced Gallery Navigation Buttons */
+        .gallery-nav-btn {
+            background: rgba(0, 0, 0, 0.7);
+            border: none;
+            color: white;
+            padding: 12px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 20;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40px;
+            height: 40px;
+        }
+        
+        .gallery-nav-btn:hover {
+            background: rgba(0, 0, 0, 0.9);
+            transform: translateY(-50%) scale(1.1);
+        }
+        
+        .gallery-nav-btn.prev {
+            left: 10px;
+        }
+        
+        .gallery-nav-btn.next {
+            right: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .gallery-nav-btn {
+                width: 36px;
+                height: 36px;
+                padding: 10px;
+            }
+            
+            .gallery-nav-btn.prev {
+                left: 8px;
+            }
+            
+            .gallery-nav-btn.next {
+                right: 8px;
+            }
+        }
+        
+        .gallery-dots {
+            position: absolute;
+            bottom: 15px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            z-index: 10;
+        }
+        
+        .gallery-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            padding: 0;
+        }
+        
+        .gallery-dot.active {
+            background: var(--racing-red);
+            transform: scale(1.2);
+        }
+        
+        .gallery-dot:hover {
+            background: rgba(255, 255, 255, 0.8);
+        }
+        
+        /* Fullscreen Gallery */
+        .fullscreen-gallery {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .fullscreen-gallery.active {
+            display: flex;
+        }
+        
+        .fullscreen-image {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            display: none;
+        }
+        
+        .fullscreen-image.active {
+            display: block;
+        }
+        
+        .fullscreen-close {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            border: none;
+            color: white;
+            padding: 15px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 24px;
+            transition: all 0.3s ease;
+            z-index: 10000;
+        }
+        
+        /* Active Brand Effect */
+        .brand-filter.active {
+            background: linear-gradient(135deg, var(--racing-red), #B30000);
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 4px 20px rgba(237, 28, 36, 0.3);
+        }
+
+        .brand-filter:hover {
+            background: rgb(255, 0, 4);
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 4px 20px rgba(237, 28, 36, 0.3);
+        }
+        
+        .brand-filter {
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .fullscreen-close:hover {
+            background: rgba(237, 28, 36, 0.9);
+        }
+        
+        .fullscreen-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.7);
+            border: none;
+            color: white;
+            padding: 20px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 24px;
+            transition: all 0.3s ease;
+            z-index: 10000;
+        }
+        
+        .fullscreen-nav:hover {
+            background: rgba(237, 28, 36, 0.9);
+        }
+        
+        .fullscreen-nav.prev {
+            left: 20px;
+        }
+        
+        .fullscreen-nav.next {
+            right: 20px;
+        }
+        
+        .fullscreen-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 0;
+            right: 0;
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            z-index: 10000;
+        }
+        
+        .fullscreen-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .fullscreen-dot.active {
+            background: var(--racing-red);
+            transform: scale(1.3);
+        }
+        
+        /* Modal Overlay */
+        .modal-overlay {
+            background-color: rgba(0, 0, 0, 0.9);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        
+        /* Modal Content Animation */
+        .modal-content {
+            animation: modalIn 0.3s ease-out;
+        }
+        
+        /* Loading Animation */
+        .loading-spinner {
+            border: 4px solid rgba(237, 28, 36, 0.3);
+            border-radius: 50%;
+            border-top: 4px solid #ED1C24;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        /* Stats Counter Animation */
+        .counter {
+            font-variant-numeric: tabular-nums;
+            font-weight: 800;
+        }
+        
+        /* Enhanced Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #FFFFFF 0%, #ED1C24 50%, #D4AF37 100%);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+        }
+        
+        .gradient-text-premium {
+            background: linear-gradient(135deg, #D4AF37 0%, #FFFFFF 50%, #ED1C24 100%);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 8s ease infinite;
+        }
+        
+        /* Pulse Animation for CTA */
+        @keyframes pulse-cta {
+            0%, 100% {
+                box-shadow: 0 0 0 0 rgba(237, 28, 36, 0.7);
+            }
+            50% {
+                box-shadow: 0 0 0 15px rgba(237, 28, 36, 0);
+            }
+        }
+        
+        .pulse-cta {
+            animation: pulse-cta 2s infinite;
+        }
+        
+        /* Mobile Menu Animation */
+        .mobile-menu {
+            transform: translateX(-100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+        
+        /* Professional Divider */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.3), transparent);
+            margin: 40px 0;
+        }
+        
+        /* Enhanced Typography */
+        .text-balance {
+            text-wrap: balance;
+        }
+        
+        /* Professional Spacing - Mobile Optimized */
+        .section-padding {
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+        
+        @media (min-width: 768px) {
+            .section-padding {
+                padding-top: 120px;
+                padding-bottom: 120px;
+            }
+        }
+        
+        /* Brand Logo Hover */
+        .brand-logo {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            filter: grayscale(100%);
+            opacity: 0.7;
+        }
+        
+        .brand-logo:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        
+        /* Enhanced Form Inputs */
+        .form-input {
+            background: rgba(26, 26, 26, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .form-input:focus {
+            border-color: var(--racing-red);
+            box-shadow: 0 0 0 3px rgba(237, 28, 36, 0.1);
+        }
+        
+        /* Price Styling */
+        .original-price {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .original-price.strikethrough {
+            color: #9CA3AF;
+        }
+        
+        .original-price.strikethrough::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #ED1C24;
+            transform: translateY(-50%);
+            opacity: 0.8;
+        }
+        
+        .discounted-price {
+            color: #ED1C24;
+            font-weight: bold;
+        }
+        
+        .sale-badge {
+            background: linear-gradient(135deg, #ED1C24, #B30000);
+            color: white;
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+        
+        /* Mobile-specific adjustments */
+        @media (max-width: 768px) {
+            /* Adjust header for mobile */
+            header .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+            
+            /* Adjust car grid for mobile */
+            #carGrid {
+                grid-template-columns: 1fr !important;
+                gap: 1.5rem !important;
+                padding: 0 1rem !important;
+            }
+            
+            /* Adjust brand filters for mobile */
+            .brand-filters-container {
+                overflow-x: auto;
+                padding-bottom: 0.5rem;
+                margin: 0 -1rem;
+                padding: 0 1rem;
+            }
+            
+            .brand-filters-container .flex {
+                flex-wrap: nowrap;
+                min-width: max-content;
+            }
+            
+            .brand-filter {
+                padding: 0.75rem 1rem !important;
+                font-size: 0.875rem !important;
+                white-space: nowrap;
+            }
+            
+            /* Adjust car card buttons for mobile */
+            .car-card .flex.space-x-4 {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+            
+            .car-card .flex.space-x-4 button {
+                width: 100%;
+            }
+            
+            /* Adjust modal for mobile */
+            .modal-content {
+                margin: 0.5rem !important;
+                max-height: 85vh !important;
+                width: calc(100% - 1rem) !important;
+            }
+            
+            .modal-content .grid {
+                grid-template-columns: 1fr !important;
+                gap: 1.5rem !important;
+            }
+            
+            /* Adjust footer for mobile */
+            footer .grid {
+                grid-template-columns: 1fr !important;
+                gap: 2rem !important;
+            }
+        }
+        
+        /* Auto-slideshow animation for car galleries */
+        @keyframes slideshow {
+            0%, 20% {
+                opacity: 1;
+            }
+            25%, 100% {
+                opacity: 0;
+            }
+        }
+        
+        /* MODAL MOBILE OPTIMIZATION */
+        @media (max-width: 768px) {
+            /* Modal container */
+            #carDetailsModal .relative.min-h-screen {
+                align-items: flex-start;
+                padding-top: 60px;
+                padding-bottom: 20px;
+            }
+            
+            /* Modal content box */
+            .modal-content {
+                max-height: 85vh !important;
+                overflow-y: auto;
+                border-radius: 12px;
+            }
+            
+            /* Modal header */
+            .modal-content .flex.justify-between {
+                padding: 1rem !important;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+            
+            .modal-content .flex.justify-between > div {
+                width: 100%;
+            }
+            
+            /* Close button */
+            #closeModal {
+                position: absolute;
+                top: 1rem;
+                right: 1rem;
+            }
+            
+            /* Modal body */
+            .modal-content .overflow-y-auto {
+                max-height: calc(85vh - 150px) !important;
+                padding: 0 1rem !important;
+            }
+            
+            /* Gallery in modal */
+            #modalCarGallery {
+                height: 250px !important;
+                border-radius: 8px;
+                margin-bottom: 1rem;
+            }
+            
+            /* Gallery dots */
+            .gallery-dots {
+                bottom: 10px;
+            }
+            
+            /* Gallery navigation buttons */
+            .gallery-nav-btn {
+                width: 32px;
+                height: 32px;
+                padding: 8px;
+            }
+            
+            .gallery-nav-btn i {
+                font-size: 12px;
+            }
+            
+            /* Quick specs grid */
+            .glass-effect.rounded-2xl.p-6 .grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+                gap: 1rem !important;
+            }
+            
+            .glass-effect.rounded-2xl.p-6 .grid > div {
+                padding-bottom: 0.75rem;
+            }
+            
+            /* Price section */
+            .glass-effect.rounded-2xl.p-6 .flex.justify-between {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            /* VIN section */
+            .flex.items-center.space-x-4 {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.75rem;
+            }
+            
+            .flex.items-center.space-x-4 > div:first-child {
+                align-self: center;
+            }
+            
+            /* Features section */
+            #modalCarFeatures {
+                flex-wrap: wrap;
+                gap: 0.5rem;
+            }
+            
+            #modalCarFeatures span {
+                font-size: 0.75rem;
+                padding: 0.4rem 0.75rem;
+            }
+            
+            /* Modal footer */
+            .modal-content .border-t {
+                padding: 1rem !important;
+            }
+            
+            .modal-content .border-t button {
+                padding: 0.75rem !important;
+                font-size: 0.875rem;
+            }
+        }
+        
+        /* Additional modal fixes for very small screens */
+        @media (max-width: 480px) {
+            #modalCarGallery {
+                height: 200px !important;
+            }
+            
+            .modal-content {
+                margin: 0.25rem !important;
+                width: calc(100% - 0.5rem) !important;
+            }
+            
+            .glass-effect.rounded-2xl.p-6 .grid {
+                grid-template-columns: 1fr !important;
+                gap: 0.75rem !important;
+            }
+            
+            /* Adjust text sizes */
+            #modalCarTitle {
+                font-size: 1.25rem !important;
+            }
+            
+            #modalCarSubtitle {
+                font-size: 0.875rem !important;
+            }
+            
+            #modalCarPrice {
+                font-size: 1.5rem !important;
+            }
+            
+            .glass-effect.rounded-2xl.p-6 .grid > div p.font-medium {
+                font-size: 0.875rem !important;
+            }
+        }
+    </style>
+</head>
+<body class="bg-deep-black text-white overflow-x-hidden font-body">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-effect border-b border-gray-800/30">
+        <div class="container mx-auto px-4 sm:px-6 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 sm:space-x-4">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center shadow-xl border border-racing-red/20">
+                        <img src="images/logo.png" alt="EKM Motors Logo" class="rounded-full w-full h-full object-cover p-1">
+                    </div>
+                    <div>
+                        <h1 class="text-lg sm:text-xl md:text-2xl font-bold text-white font-display tracking-tight">E. KHAWLY MOTORS</h1>
+                        <p class="text-xs text-gray-400 tracking-wider uppercase hidden sm:block">PREMIUM AUTO DEALERSHIP</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8 lg:space-x-10">
+                    <a href="#inventory" class="text-white hover:text-racing-red transition-colors duration-300 font-medium text-sm tracking-wide relative group">
+                        <span>INVENTORY</span>
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-racing-red group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#brands" class="text-white hover:text-racing-red transition-colors duration-300 font-medium text-sm tracking-wide relative group">
+                        <span>BRANDS</span>
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-racing-red group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#about" class="text-white hover:text-racing-red transition-colors duration-300 font-medium text-sm tracking-wide relative group">
+                        <span>ABOUT</span>
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-racing-red group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#contact" class="text-white hover:text-racing-red transition-colors duration-300 font-medium text-sm tracking-wide relative group">
+                        <span>CONTACT</span>
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-racing-red group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                </nav>
+                
+                <!-- Header Actions -->
+                <div class="flex items-center space-x-2 sm:space-x-3">
+                    <!-- Search Button -->
+                    <button id="searchToggle" class="p-2 sm:p-3 rounded-xl bg-charcoal hover:bg-gray-800 transition-all duration-300 btn-hover group border border-gray-800">
+                        <i class="fas fa-search text-gray-400 group-hover:text-white transition-colors text-sm"></i>
+                    </button>
+                    
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobileMenuToggle" class="p-2 sm:p-3 rounded-xl bg-charcoal hover:bg-gray-800 transition-all duration-300 btn-hover md:hidden border border-gray-800">
+                        <i class="fas fa-bars text-gray-400"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Global Search Bar -->
+            <div id="searchBar" class="hidden mt-4 animate-slide-up">
+                <div class="relative">
+                    <input type="text" 
+                           id="globalSearch"
+                           placeholder="Search by model, brand, year, or features..."
+                           class="form-input w-full px-4 sm:px-6 py-3 sm:py-4 rounded-xl focus:outline-none text-white placeholder-gray-500 transition-all duration-300 text-sm sm:text-base">
+                    <button class="absolute right-3 sm:right-4 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-racing-red transition-colors">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu fixed inset-y-0 left-0 w-full max-w-sm bg-charcoal z-50 p-6 border-r border-gray-800/50 overflow-y-auto">
+        <div class="flex justify-between items-center mb-8">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full border border-racing-red/20 overflow-hidden">
+                    <img src="images/logo.png" alt="EKM Motors Logo" class="rounded-full w-full h-full object-cover p-1">
+                </div>
+                <h2 class="text-lg sm:text-xl font-bold font-display">MENU</h2>
+            </div>
+            <button id="closeMobileMenu" class="p-2 sm:p-3 hover:bg-gray-800 rounded-lg transition-colors border border-gray-800">
+                <i class="fas fa-times text-lg sm:text-xl"></i>
+            </button>
+        </div>
+        <nav class="space-y-4 mb-8">
+            <a href="#inventory" class="block py-3 text-base sm:text-lg hover:text-racing-red transition-colors border-b border-gray-800/50 font-medium">INVENTORY</a>
+            <a href="#brands" class="block py-3 text-base sm:text-lg hover:text-racing-red transition-colors border-b border-gray-800/50 font-medium">BRANDS</a>
+            <a href="#about" class="block py-3 text-base sm:text-lg hover:text-racing-red transition-colors border-b border-gray-800/50 font-medium">ABOUT US</a>
+            <a href="#contact" class="block py-3 text-base sm:text-lg hover:text-racing-red transition-colors border-b border-gray-800/50 font-medium">CONTACT</a>
+        </nav>
+        
+        <div class="space-y-4 mb-8">
+            <p class="text-gray-400 text-sm font-medium tracking-wider">CONNECT WITH US</p>
+            <a href="https://wa.me/96103595866" target="_blank" class="flex items-center space-x-3 py-3 px-4 bg-green-600/10 hover:bg-green-600/20 rounded-xl transition-colors border border-green-600/20">
+                <i class="fab fa-whatsapp text-green-400 text-lg"></i>
+                <span class="font-medium">WhatsApp Inquiry</span>
+            </a>
+            <a href="https://instagram.com/e.khawlymotors" target="_blank" class="flex items-center space-x-3 py-3 px-4 bg-pink-600/10 hover:bg-pink-600/20 rounded-xl transition-colors border border-pink-600/20">
+                <i class="fab fa-instagram text-pink-400 text-lg"></i>
+                <span class="font-medium">Instagram</span>
+            </a>
+            <a href="https://www.facebook.com/p/Ekhawlymotors-61575617819929/" target="_blank" class="flex items-center space-x-3 py-3 px-4 bg-blue-600/10 hover:bg-blue-600/20 rounded-xl transition-colors border border-blue-600/20">
+                <i class="fab fa-facebook text-blue-400 text-lg"></i>
+                <span class="font-medium">Facebook</span>
+            </a>
+            <a href="https://www.tiktok.com/@e.khawlymotors" target="_blank" class="flex items-center space-x-3 py-3 px-4 bg-black hover:bg-gray-900 rounded-xl transition-colors border border-gray-800">
+                <i class="fab fa-tiktok text-white text-lg"></i>
+                <span class="font-medium">TikTok</span>
+            </a>
+            <a href="https://maps.app.goo.gl/xJdzsWCvZ9juiyWh8" target="_blank" class="flex items-center space-x-3 py-3 px-4 bg-blue-500/10 hover:bg-blue-500/20 rounded-xl transition-colors border border-blue-500/20">
+                <i class="fas fa-map-marker-alt text-blue-400 text-lg"></i>
+                <span class="font-medium">Our Location</span>
+            </a>
+            <a href="https://www.olx.com.lb/en/companies/8484" target="_blank" class="flex items-center space-x-3 py-3 px-4 bg-orange-600/10 hover:bg-orange-600/20 rounded-xl transition-colors border border-orange-600/20">
+                <i class="fas fa-car text-orange-400 text-lg"></i>
+                <span class="font-medium">Dubizzle</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Car Details Modal - MOBILE OPTIMIZED -->
+    <div id="carDetailsModal" class="fixed inset-0 z-50 hidden overflow-y-auto">
+        <div class="modal-overlay fixed inset-0"></div>
+        <div class="relative min-h-screen flex items-center justify-center p-2 sm:p-4">
+            <div class="modal-content glass-effect-premium rounded-lg sm:rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-hidden shadow-2xl mx-auto">
+                <!-- Modal Header -->
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center p-4 sm:p-6 md:p-8 border-b border-gray-800/50 gap-4">
+                    <div class="flex-1 min-w-0">
+                        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold font-display mb-1 sm:mb-2 truncate" id="modalCarTitle">Car Details</h3>
+                        <p class="text-gray-400 text-sm sm:text-base truncate" id="modalCarSubtitle"></p>
+                    </div>
+                    <button id="closeModal" class="p-2 sm:p-3 hover:bg-gray-800 rounded-lg transition-colors border border-gray-800 flex-shrink-0 self-end sm:self-auto">
+                        <i class="fas fa-times text-lg sm:text-xl"></i>
+                    </button>
+                </div>
+                
+                <!-- Modal Content -->
+                <div class="p-4 sm:p-6 md:p-8 overflow-y-auto max-h-[calc(90vh-180px)]">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-10">
+                        <!-- Left Column - Images & Basic Info -->
+                        <div class="space-y-6 sm:space-y-8">
+                            <!-- Car Image Gallery -->
+                            <div class="relative rounded-lg sm:rounded-xl overflow-hidden car-gallery group" id="modalCarGallery" style="height: 250px; sm{height: 300px;} md{height: 350px;}">
+                                <!-- Images will be loaded here -->
+                                <div class="gallery-dots" id="modalGalleryDots"></div>
+                                <!-- Navigation Arrows -->
+                                <button class="gallery-nav-btn prev" id="modalPrevBtn">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="gallery-nav-btn next" id="modalNextBtn">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                                <!-- Zoom Button -->
+                                <button class="gallery-nav-btn absolute top-3 sm:top-4 right-3 sm:right-4 z-10 opacity-0 group-hover:opacity-100 transition-opacity" id="modalZoomBtn">
+                                    <i class="fas fa-expand text-sm"></i>
+                                </button>
+                            </div>
+                            
+                            <!-- Basic Specifications -->
+                            <div class="glass-effect rounded-lg sm:rounded-xl p-4 sm:p-6">
+                                <h4 class="font-semibold mb-4 sm:mb-6 text-lg font-display tracking-tight">Quick Specs</h4>
+                                <div class="grid grid-cols-2 gap-3 sm:gap-4 md:gap-5">
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Year</p>
+                                        <p class="font-medium text-sm sm:text-base md:text-lg" id="modalCarYear"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Mileage</p>
+                                        <p class="font-medium text-sm sm:text-base md:text-lg" id="modalCarMileage"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Transmission</p>
+                                        <p class="font-medium text-sm sm:text-base md:text-lg" id="modalCarTransmission"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Fuel Type</p>
+                                        <p class="font-medium text-sm sm:text-base md:text-lg" id="modalCarFuel"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Engine Size</p>
+                                        <p class="font-medium text-sm sm:text-base md:text-lg" id="modalCarEngine"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Horsepower</p>
+                                        <p class="font-medium text-sm sm:text-base md:text-lg" id="modalCarHorsepower"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Right Column - Detailed Information -->
+                        <div class="space-y-6 sm:space-y-8">
+                            <!-- Price Section -->
+                            <div class="glass-effect rounded-lg sm:rounded-xl p-4 sm:p-6">
+                                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-3 sm:gap-0">
+                                    <div class="flex-1">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1 sm:mb-2">PRICE</p>
+                                        <div id="modalCarPriceContainer">
+                                            <!-- Price will be loaded here dynamically -->
+                                        </div>
+                                    </div>
+                                    <div class="sm:text-right">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1 sm:mb-2">Condition</p>
+                                        <span class="inline-block px-3 sm:px-4 py-1 sm:py-1.5 bg-green-600/20 text-green-400 rounded-full text-xs sm:text-sm font-medium" id="modalCarCondition"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- VIN Number -->
+                            <div class="glass-effect rounded-lg sm:rounded-xl p-3 sm:p-4 md:p-5">
+                                <div class="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
+                                    <div class="w-10 h-10 sm:w-12 sm:h-12 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-fingerprint text-racing-red text-sm sm:text-lg"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-gray-400 text-xs sm:text-sm">VIN NUMBER</p>
+                                        <p class="font-mono font-medium text-sm sm:text-base md:text-lg tracking-wider truncate" id="modalCarVin"></p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Description -->
+                            <div>
+                                <h4 class="font-semibold mb-3 sm:mb-4 text-lg font-display tracking-tight">Description</h4>
+                                <div class="text-gray-300 leading-relaxed text-sm sm:text-base max-h-32 sm:max-h-40 overflow-y-auto pr-2" id="modalCarDescription">
+                                    <!-- Description will be loaded here -->
+                                </div>
+                            </div>
+                            
+                            <!-- Additional Details -->
+                            <div class="glass-effect rounded-lg sm:rounded-xl p-4 sm:p-6">
+                                <h4 class="font-semibold mb-4 sm:mb-6 text-lg font-display tracking-tight">Additional Details</h4>
+                                <div class="grid grid-cols-2 gap-3 sm:gap-4 md:gap-5">
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Color</p>
+                                        <p class="font-medium text-sm sm:text-base" id="modalCarColor"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Doors</p>
+                                        <p class="font-medium text-sm sm:text-base" id="modalCarDoors"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Seats</p>
+                                        <p class="font-medium text-sm sm:text-base" id="modalCarSeats"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Category</p>
+                                        <p class="font-medium text-sm sm:text-base" id="modalCarCategory"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Source</p>
+                                        <p class="font-medium text-sm sm:text-base" id="modalCarSource"></p>
+                                    </div>
+                                    <div class="pb-3 sm:pb-4 border-b border-gray-800/50">
+                                        <p class="text-gray-400 text-xs sm:text-sm mb-1">Discounted Price</p>
+                                        <p class="font-medium text-sm sm:text-base" id="modalCarDiscountedPrice"></p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Features -->
+                            <div>
+                                <h4 class="font-semibold mb-3 sm:mb-4 text-lg font-display tracking-tight">Key Features</h4>
+                                <div class="flex flex-wrap gap-2 sm:gap-3" id="modalCarFeatures">
+                                    <!-- Features will be loaded here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Modal Footer -->
+                <div class="p-4 sm:p-6 md:p-8 border-t border-gray-800/50">
+                    <button onclick="inquiryWhatsAppFromModal()" 
+                            class="w-full bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold flex items-center justify-center space-x-2 sm:space-x-3 transition-all duration-300 btn-hover shadow-lg text-sm sm:text-base">
+                        <i class="fab fa-whatsapp text-lg sm:text-xl"></i>
+                        <span class="tracking-wide">Contact via WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fullscreen Gallery -->
+    <div id="fullscreenGallery" class="fullscreen-gallery">
+        <button class="fullscreen-close" id="fullscreenClose">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="fullscreen-nav prev" id="fullscreenPrev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="fullscreen-nav next" id="fullscreenNext">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div id="fullscreenImages" class="relative w-full h-full flex items-center justify-center">
+            <!-- Images will be loaded here -->
+        </div>
+        <div class="fullscreen-dots" id="fullscreenDots"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="pt-16 sm:pt-20 md:pt-24">
+        <!-- Hero Section - MOBILE OPTIMIZED -->
+        <section id="hero" class="hero-section relative overflow-hidden">
+            <!-- Hero Video (Background) -->
+            <div class="hero-video-container">
+                <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1611919006980-8d937d6dfd6d?q=80&w=2000">
+                    <source src="images/vid.mp4" type="video/mp4">
+                    <!-- Fallback image if video doesn't load -->
+                    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1611919006980-8d937d6dfd6d?q=80&w=2000')"></div>
+                </video>
+                <div class="absolute inset-0 bg-gradient-to-r from-deep-black via-deep-black/90 to-transparent z-10"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-deep-black via-transparent to-transparent z-10"></div>
+            </div>
+            
+            <!-- Hero Content Container -->
+            <div class="hero-content-container">
+                <div class="container mx-auto px-4 sm:px-6 h-full flex items-center">
+                    <div id="heroTextSlides" class="w-full max-w-2xl relative">
+                        <!-- Slide 1 -->
+                        <div class="hero-text-slide active">
+                            <div class="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
+                                <div class="w-2 h-2 sm:w-3 sm:h-3 bg-racing-red rounded-full"></div>
+                                <span class="text-xs sm:text-sm font-medium tracking-wider text-gray-300">PREMIUM COLLECTION</span>
+                            </div>
+                            <h2 class="mobile-scale-text text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold mb-6 sm:mb-8 leading-tight font-display">
+                                <span class="gradient-text">Excellence</span><br>
+                                <span class="mobile-scale-text">Redefined</span>
+                            </h2>
+                            <p class="mobile-scale-subtext text-base sm:text-lg md:text-xl text-gray-300 mb-8 sm:mb-10 leading-relaxed max-w-xl">
+                                Discover Lebanon's most exclusive collection of luxury and performance vehicles, curated for the discerning enthusiast.
+                            </p>
+                            <div class="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
+                                <a href="#inventory" class="bg-racing-red hover:bg-red-700 text-white px-6 sm:px-8 md:px-10 py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 btn-hover pulse-cta text-sm sm:text-base tracking-wider text-center">
+                                    EXPLORE COLLECTION
+                                </a>
+                                <a href="#contact" class="glass-effect hover:bg-gray-800/50 text-white px-6 sm:px-8 md:px-10 py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 btn-hover text-sm sm:text-base tracking-wider text-center">
+                                    VISIT SHOWROOM
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 2 -->
+                        <div class="hero-text-slide">
+                            <div class="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
+                                <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                                <span class="text-xs sm:text-sm font-medium tracking-wider text-gray-300">PERFORMANCE LEGACY</span>
+                            </div>
+                            <h2 class="mobile-scale-text text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold mb-6 sm:mb-8 leading-tight font-display">
+                                <span class="gradient-text-premium">Power</span><br>
+                                <span class="mobile-scale-text">Perfected</span>
+                            </h2>
+                            <p class="mobile-scale-subtext text-base sm:text-lg md:text-xl text-gray-300 mb-8 sm:mb-10 leading-relaxed max-w-xl">
+                                Experience automotive mastery with our hand-selected performance vehicles, each engineered for extraordinary driving.
+                            </p>
+                            <div class="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
+                                <a href="#inventory" class="bg-racing-red hover:bg-red-700 text-white px-6 sm:px-8 md:px-10 py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 btn-hover pulse-cta text-sm sm:text-base tracking-wider text-center">
+                                    VIEW INVENTORY
+                                </a>
+                                <a href="#brands" class="glass-effect hover:bg-gray-800/50 text-white px-6 sm:px-8 md:px-10 py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 btn-hover text-sm sm:text-base tracking-wider text-center">
+                                    OUR BRANDS
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Slide 3 -->
+                        <div class="hero-text-slide">
+                            <div class="flex items-center space-x-2 sm:space-x-3 mb-4 sm:mb-6">
+                                <div class="w-2 h-2 sm:w-3 sm:h-3 bg-silver rounded-full"></div>
+                                <span class="text-xs sm:text-sm font-medium tracking-wider text-gray-300">ELITE CRAFTMANSHIP</span>
+                            </div>
+                            <h2 class="mobile-scale-text text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold mb-6 sm:mb-8 leading-tight font-display">
+                                <span class="gradient-text">Luxury</span><br>
+                                <span class="mobile-scale-text">Elevated</span>
+                            </h2>
+                            <p class="mobile-scale-subtext text-base sm:text-lg md:text-xl text-gray-300 mb-8 sm:mb-10 leading-relaxed max-w-xl">
+                                Where precision engineering meets timeless elegance. Experience automotive perfection at its finest.
+                            </p>
+                            <div class="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4">
+                                <a href="#inventory" class="bg-racing-red hover:bg-red-700 text-white px-6 sm:px-8 md:px-10 py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 btn-hover pulse-cta text-sm sm:text-base tracking-wider text-center">
+                                    BROWSE LUXURY
+                                </a>
+                                <a href="#about" class="glass-effect hover:bg-gray-800/50 text-white px-6 sm:px-8 md:px-10 py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 btn-hover text-sm sm:text-base tracking-wider text-center">
+                                    OUR STORY
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Stats Container - MOBILE OPTIMIZED -->
+            <div class="hero-stats-container">
+                <!-- Stats Slide 1 -->
+                <div class="stat-badge hero-stats-slide active rounded-xl sm:rounded-2xl p-4 sm:p-6 min-w-[100px] sm:min-w-[140px]">
+                    <div class="text-2xl sm:text-3xl md:text-4xl font-bold text-gold mb-1 sm:mb-2 counter font-display" data-target="4000">0</div>
+                    <div class="text-xs sm:text-sm text-gray-300 uppercase tracking-wider">Happy Customers</div>
+                    <div class="mt-2 sm:mt-3 w-6 sm:w-8 h-1 bg-gradient-to-r from-gold to-transparent rounded-full"></div>
+                </div>
+                
+                <!-- Stats Slide 2 -->
+                <div class="stat-badge hero-stats-slide rounded-xl sm:rounded-2xl p-4 sm:p-6 min-w-[100px] sm:min-w-[140px]">
+                    <div class="text-2xl sm:text-3xl md:text-4xl font-bold text-racing-red mb-1 sm:mb-2 counter font-display" data-target="35">0</div>
+                    <div class="text-xs sm:text-sm text-gray-300 uppercase tracking-wider">Years of Excellence</div>
+                    <div class="mt-2 sm:mt-3 w-6 sm:w-8 h-1 bg-gradient-to-r from-racing-red to-transparent rounded-full"></div>
+                </div>
+                
+                <!-- Stats Slide 3 -->
+                <div class="stat-badge hero-stats-slide rounded-xl sm:rounded-2xl p-4 sm:p-6 min-w-[100px] sm:min-w-[140px]">
+                    <div class="text-2xl sm:text-3xl md:text-4xl font-bold text-silver mb-1 sm:mb-2 counter font-display" data-target="4500">0</div>
+                    <div class="text-xs sm:text-sm text-gray-300 uppercase tracking-wider">Cars Delivered</div>
+                    <div class="mt-2 sm:mt-3 w-6 sm:w-8 h-1 bg-gradient-to-r from-silver to-transparent rounded-full"></div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Divider -->
+        <div class="divider"></div>
+
+        <!-- Search & Filter Section -->
+        <section class="py-8 sm:py-12 bg-gradient-to-b from-transparent to-charcoal/30">
+            <div class="container mx-auto px-4 sm:px-6">
+                <div class="max-w-4xl mx-auto">
+                    <div class="text-center mb-6 sm:mb-8 md:mb-10">
+                        <div class="inline-flex items-center justify-center space-x-1 sm:space-x-2 mb-3 sm:mb-4">
+                            <div class="w-1 h-1 sm:w-2 sm:h-2 bg-racing-red rounded-full"></div>
+                            <div class="w-1 h-1 sm:w-2 sm:h-2 bg-racing-red rounded-full"></div>
+                            <div class="w-1 h-1 sm:w-2 sm:h-2 bg-racing-red rounded-full"></div>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-3 sm:mb-4 font-display">Find Your Perfect Vehicle</h3>
+                        <p class="text-gray-400 text-sm sm:text-base">Search through our curated collection of premium vehicles</p>
+                    </div>
+                    <div class="relative">
+                        <input type="text" 
+                               id="carSearch"
+                               placeholder="Search by model, brand, year, or features..."
+                               class="form-input w-full px-4 sm:px-6 md:px-8 py-3 sm:py-4 md:py-5 rounded-lg sm:rounded-xl md:rounded-2xl focus:outline-none text-white placeholder-gray-500 transition-all duration-300 shadow-lg sm:shadow-2xl text-sm sm:text-base md:text-lg">
+                        <button class="absolute right-3 sm:right-4 md:right-6 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-racing-red transition-colors">
+                            <i class="fas fa-search text-base sm:text-lg md:text-xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Car Inventory Section -->
+        <section id="inventory" class="py-12 sm:py-16 md:py-24 section-padding">
+            <div class="container mx-auto px-4 sm:px-6">
+                <div class="w-full">
+                    <!-- Grid Controls -->
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-8 sm:mb-12 md:mb-16">
+                        <div class="mb-6 md:mb-0">
+                            <div class="flex items-center space-x-2 sm:space-x-3 mb-3 sm:mb-4">
+                                <div class="w-2 h-2 sm:w-3 sm:h-3 bg-racing-red rounded-full"></div>
+                                <span class="text-xs sm:text-sm font-medium tracking-wider text-gray-300 uppercase">PREMIUM SELECTION</span>
+                            </div>
+                            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 font-display">Our Collection</h2>
+                            <p class="text-gray-400 text-base sm:text-lg" id="carCount">Loading vehicles...</p>
+                        </div>
+                        
+                        <!-- Brand Filter -->
+                        <div class="mt-4 md:mt-0">
+                            <div class="brand-filters-container">
+                                <div class="flex gap-2 sm:gap-2" style="margin: 10px;">
+                                    <button class="brand-filter glass-effect px-4 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium transition-all duration-300" data-brand="all" >
+                                        All Brands
+                                    </button>
+                                    <button class="brand-filter glass-effect px-4 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium transition-all duration-300" data-brand="mercedes">
+                                        Mercedes
+                                    </button>
+                                    <button class="brand-filter glass-effect px-4 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium transition-all duration-300" data-brand="bmw">
+                                        BMW
+                                    </button>
+                                    <button class="brand-filter glass-effect px-4 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium transition-all duration-300" data-brand="audi">
+                                        Audi
+                                    </button>
+                                    <button class="brand-filter glass-effect px-4 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium transition-all duration-300" data-brand="toyota">
+                                        Toyota
+                                    </button>
+                                    <button class="brand-filter glass-effect px-4 sm:px-6 py-2 sm:py-3 rounded-lg sm:rounded-xl text-xs sm:text-sm font-medium transition-all duration-300" data-brand="ford">
+                                        Ford
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Car Cards Grid -->
+                    <div id="carGrid" class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8" style="justify-content: center; align-items: center;">
+                        <!-- dynamically loaded -->
+                    </div>
+                    
+                    <!-- Loading State -->
+                    <div id="loadingState" class="text-center py-12 sm:py-16 md:py-20">
+                        <div class="loading-spinner mx-auto mb-4 sm:mb-6"></div>
+                        <p class="text-gray-400 text-base sm:text-lg">Loading premium vehicles...</p>
+                    </div>
+                    
+                    <!-- Empty State -->
+                    <div id="emptyState" class="hidden text-center py-12 sm:py-16 md:py-24">
+                        <div class="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 mx-auto mb-6 sm:mb-8 bg-charcoal rounded-xl sm:rounded-2xl flex items-center justify-center">
+                            <i class="fas fa-car text-2xl sm:text-3xl md:text-4xl text-gray-700"></i>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-4 sm:mb-6 font-display">No vehicles found</h3>
+                        <p class="text-gray-400 text-base sm:text-lg mb-8 sm:mb-10 max-w-md mx-auto">Try adjusting your search criteria or explore our featured collection</p>
+                        <button onclick="clearAllFilters()" class="bg-racing-red hover:bg-red-700 text-white px-6 sm:px-8 py-2 sm:py-3 rounded-lg sm:rounded-xl font-semibold transition-all duration-300 btn-hover text-sm sm:text-base">
+                            Clear All Filters
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Brands Section -->
+        <section id="brands" class="py-16 sm:py-20 md:py-28 bg-gradient-to-b from-charcoal to-deep-black">
+            <div class="container mx-auto px-4 sm:px-6">
+                <div class="text-center mb-12 sm:mb-16 md:mb-20">
+                    <div class="flex items-center justify-center space-x-1 sm:space-x-2 md:space-x-3 mb-4 sm:mb-6">
+                        <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                        <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                        <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-4 sm:mb-6 font-display">Elite Automotive Brands</h2>
+                    <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto">We partner with the world's most prestigious automotive manufacturers to bring you exceptional vehicles</p>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6 md:gap-8">
+                    <!-- Brand Logos -->
+                    <div class="glass-effect p-6 sm:p-8 md:p-10 rounded-xl sm:rounded-2xl flex items-center justify-center hover:scale-105 transition-transform duration-300 brand-logo group">
+                        <span class="text-lg sm:text-xl md:text-2xl font-bold text-white font-display group-hover:text-gold transition-colors">MERCEDES</span>
+                    </div>
+                    <div class="glass-effect p-6 sm:p-8 md:p-10 rounded-xl sm:rounded-2xl flex items-center justify-center hover:scale-105 transition-transform duration-300 brand-logo group">
+                        <span class="text-lg sm:text-xl md:text-2xl font-bold text-white font-display group-hover:text-gold transition-colors">BMW</span>
+                    </div>
+                    <div class="glass-effect p-6 sm:p-8 md:p-10 rounded-xl sm:rounded-2xl flex items-center justify-center hover:scale-105 transition-transform duration-300 brand-logo group">
+                        <span class="text-lg sm:text-xl md:text-2xl font-bold text-white font-display group-hover:text-gold transition-colors">AUDI</span>
+                    </div>
+                    <div class="glass-effect p-6 sm:p-8 md:p-10 rounded-xl sm:rounded-2xl flex items-center justify-center hover:scale-105 transition-transform duration-300 brand-logo group">
+                        <span class="text-lg sm:text-xl md:text-2xl font-bold text-white font-display group-hover:text-gold transition-colors">TOYOTA</span>
+                    </div>
+                    <div class="glass-effect p-6 sm:p-8 md:p-10 rounded-xl sm:rounded-2xl flex items-center justify-center hover:scale-105 transition-transform duration-300 brand-logo group">
+                        <span class="text-lg sm:text-xl md:text-2xl font-bold text-white font-display group-hover:text-gold transition-colors">FORD</span>
+                    </div>
+                    <div class="glass-effect p-6 sm:p-8 md:p-10 rounded-xl sm:rounded-2xl flex items-center justify-center hover:scale-105 transition-transform duration-300 brand-logo group">
+                        <span class="text-lg sm:text-xl md:text-2xl font-bold text-white font-display group-hover:text-gold transition-colors">KIA</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-16 sm:py-20 md:py-32 relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-br from-deep-black via-charcoal to-deep-black opacity-95"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(212,175,55,0.1)_0%,_transparent_70%)]"></div>
+            <div class="container mx-auto px-4 sm:px-6 relative z-10">
+                <div class="grid md:grid-cols-2 gap-8 sm:gap-12 md:gap-20 items-center">
+                    <div class="relative">
+                        <div class="relative rounded-xl sm:rounded-2xl md:rounded-3xl overflow-hidden shadow-xl sm:shadow-2xl border border-gray-800/50">
+                            <img src="images/image.png" 
+                                 alt="EKM Motors Showroom" 
+                                 class="w-full h-[300px] sm:h-[400px] md:h-[500px] lg:h-[600px] object-cover image-zoom">
+                            <!-- Enhanced 15+ Years Badge -->
+                            <div class="absolute bottom-4 sm:bottom-6 md:bottom-10 right-4 sm:right-6 md:right-10 stat-badge p-4 sm:p-6 md:p-8 rounded-lg sm:rounded-xl md:rounded-2xl w-40 sm:w-48 md:w-56 shadow-lg sm:shadow-xl md:shadow-2xl animate-subtle-float">
+                                <div class="flex items-center space-x-2 sm:space-x-3 mb-2 sm:mb-3">
+                                    <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                                    <span class="text-xs font-medium tracking-wider text-gold">LEGACY</span>
+                                </div>
+                                <p class="text-3xl sm:text-4xl md:text-5xl font-bold text-gold counter font-display" data-target="35">0</p>
+                                <p class="text-xs sm:text-sm mt-2 sm:mt-3 text-gray-300 uppercase tracking-wider">Years of Excellence</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center space-x-2 sm:space-x-3 mb-6 sm:mb-8">
+                            <div class="w-2 h-2 sm:w-3 sm:h-3 bg-racing-red rounded-full"></div>
+                            <span class="text-xs sm:text-sm font-medium tracking-wider text-gray-300 uppercase">OUR STORY</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 font-display leading-tight">Driving Excellence Since 1990</h2>
+                        <p class="text-gray-300 mb-8 sm:mb-10 leading-relaxed text-base sm:text-lg text-balance">
+                            Located on Dbayeh Highway, Lebanon, E. Khawly Motors has been setting the standard for luxury automotive sales for over 35 years. Our commitment to excellence, transparency, and unparalleled customer satisfaction has established us as the preferred choice for discerning buyers across the region.
+                        </p>
+                        <div class="space-y-6 sm:space-y-8">
+                            <div class="flex items-start space-x-4 sm:space-x-6">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30 flex-shrink-0">
+                                    <i class="fas fa-shield-alt text-racing-red text-base sm:text-lg md:text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-2 sm:mb-3 text-lg sm:text-xl font-display">Quality Assurance</h4>
+                                    <p class="text-gray-400 text-sm sm:text-base">Every vehicle undergoes our proprietary 150-point inspection process, ensuring absolute perfection.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4 sm:space-x-6">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30 flex-shrink-0">
+                                    <i class="fas fa-handshake text-racing-red text-base sm:text-lg md:text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-2 sm:mb-3 text-lg sm:text-xl font-display">Transparent Process</h4>
+                                    <p class="text-gray-400 text-sm sm:text-base">Complete vehicle history disclosure with certified condition reports for every vehicle.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-4 sm:space-x-6">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30 flex-shrink-0">
+                                    <i class="fas fa-headset text-racing-red text-base sm:text-lg md:text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-2 sm:mb-3 text-lg sm:text-xl font-display">Premium Support</h4>
+                                    <p class="text-gray-400 text-sm sm:text-base">Dedicated 24/7 customer support and comprehensive after-sales service.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 sm:py-20 md:py-32 bg-gradient-to-b from-deep-black to-charcoal">
+            <div class="container mx-auto px-4 sm:px-6">
+                <div class="max-w-4xl mx-auto text-center mb-12 sm:mb-16 md:mb-20">
+                    <div class="flex items-center justify-center space-x-1 sm:space-x-2 md:space-x-3 mb-6 sm:mb-8">
+                        <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                        <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                        <div class="w-2 h-2 sm:w-3 sm:h-3 bg-gold rounded-full"></div>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 font-display">Visit Our Exclusive Showroom</h2>
+                    <p class="text-gray-400 text-base sm:text-lg max-w-2xl mx-auto">
+                        Experience our collection firsthand at our flagship showroom on Dbayeh Highway. Our expert team awaits your visit.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 sm:gap-12 md:gap-16">
+                    <!-- Contact Info -->
+                    <div class="glass-effect-premium rounded-xl sm:rounded-2xl md:rounded-3xl p-6 sm:p-8 md:p-12">
+                        <h3 class="text-xl sm:text-2xl md:text-3xl font-bold mb-8 sm:mb-10 md:mb-12 font-display">Contact Information</h3>
+                        
+                        <div class="space-y-8 sm:space-y-10 md:space-y-12">
+                            <div class="flex items-start space-x-4 sm:space-x-6">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30 flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-racing-red text-base sm:text-lg md:text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-2 sm:mb-3 text-lg sm:text-xl font-display">Location</h4>
+                                    <p class="text-gray-400 text-base sm:text-lg">Dbayeh Highway<br>Beirut, Lebanon</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4 sm:space-x-6">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30 flex-shrink-0">
+                                    <i class="fas fa-phone text-racing-red text-base sm:text-lg md:text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-2 sm:mb-3 text-lg sm:text-xl font-display">Phone</h4>
+                                    <p class="text-gray-400 text-base sm:text-lg">+961 3 595 866</p>
+                                    <p class="text-gray-400 text-base sm:text-lg">+961 70 677 699</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4 sm:space-x-6">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30 flex-shrink-0">
+                                    <i class="fas fa-envelope text-racing-red text-base sm:text-lg md:text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-2 sm:mb-3 text-lg sm:text-xl font-display">Email</h4>
+                                    <p class="text-gray-400 text-base sm:text-lg">eliekhawlymotors@gmail.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4 sm:space-x-6">
+                                <div class="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30 flex-shrink-0">
+                                    <i class="fas fa-clock text-racing-red text-base sm:text-lg md:text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold mb-2 sm:mb-3 text-lg sm:text-xl font-display">Business Hours</h4>
+                                    <p class="text-gray-400 text-base sm:text-lg">Monday - Friday: 9:00 AM - 7:00 PM</p>
+                                    <p class="text-gray-400 text-base sm:text-lg">Saturday: 10:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Map Placeholder -->
+                    <div class="glass-effect-premium rounded-xl sm:rounded-2xl md:rounded-3xl overflow-hidden">
+                        <div class="h-full bg-gradient-to-br from-charcoal to-deep-black flex items-center justify-center p-6 sm:p-8 md:p-12">
+                            <div class="text-center">
+                                <div class="w-14 h-14 sm:w-16 sm:h-16 md:w-20 md:h-20 mx-auto mb-6 sm:mb-8 bg-racing-red/20 rounded-lg sm:rounded-xl flex items-center justify-center border border-racing-red/30">
+                                    <i class="fas fa-map-marked-alt text-racing-red text-xl sm:text-2xl"></i>
+                                </div>
+                                <h4 class="text-lg sm:text-xl md:text-2xl font-bold mb-3 sm:mb-4 font-display">Prime Location</h4>
+                                <p class="text-gray-400 mb-6 sm:mb-8 text-sm sm:text-base">Our flagship showroom is conveniently located on Dbayeh Highway, easily accessible from all parts of Beirut.</p>
+                                <a href="https://maps.app.goo.gl/xJdzsWCvZ9juiyWh8" target="_blank" class="inline-flex items-center space-x-2 sm:space-x-3 text-racing-red hover:text-red-500 transition-colors font-semibold text-sm sm:text-base">
+                                    <span>Get Directions</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal border-t border-gray-800/30">
+        <div class="container mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-10 md:gap-12">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-4 sm:space-x-6 mb-8 sm:mb-10 md:mb-12">
+                        <div class="w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center shadow-xl border border-racing-red/20">
+                            <img src="images/logo.png" alt="EKM Motors Logo" class="rounded-full w-full h-full object-cover p-1">
+                        </div>
+                        <div>
+                            <h3 class="text-lg sm:text-xl md:text-2xl font-bold font-display">E. KHAWLY MOTORS</h3>
+                            <p class="text-xs text-gray-400 tracking-wider uppercase mt-1 sm:mt-2">PREMIUM AUTO DEALERSHIP</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-8 sm:mb-10 md:mb-12 leading-relaxed text-balance text-sm sm:text-base">
+                        Lebanon's premier destination for luxury and performance vehicles, delivering excellence on Dbayyeh Highway since 1990.
+                    </p>
+                    <div class="flex flex-wrap gap-3 sm:gap-4">
+                        <a href="https://www.facebook.com/p/Ekhawlymotors-61575617819929/" target="_blank" class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-800 hover:bg-blue-600 rounded-full flex items-center justify-center transition-all duration-300 btn-hover border border-gray-800">
+                            <i class="fab fa-facebook-f text-sm sm:text-base"></i>
+                        </a>
+                        <a href="https://instagram.com/e.khawlymotors" target="_blank" class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-800 hover:bg-pink-600 rounded-full flex items-center justify-center transition-all duration-300 btn-hover border border-gray-800">
+                            <i class="fab fa-instagram text-sm sm:text-base"></i>
+                        </a>
+                        <a href="https://wa.me/96103595866" target="_blank" class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-800 hover:bg-green-600 rounded-full flex items-center justify-center transition-all duration-300 btn-hover border border-gray-800">
+                            <i class="fab fa-whatsapp text-sm sm:text-base"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@e.khawlymotors" target="_blank" class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-800 hover:bg-black rounded-full flex items-center justify-center transition-all duration-300 btn-hover border border-gray-800">
+                            <i class="fab fa-tiktok text-sm sm:text-base"></i>
+                        </a>
+                        <a href="https://www.olx.com.lb/en/companies/8484" target="_blank" class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-800 hover:bg-orange-600 rounded-full flex items-center justify-center transition-all duration-300 btn-hover border border-gray-800">
+                            <i class="fas fa-car text-sm sm:text-base"></i>
+                        </a>
+                        <a href="https://maps.app.goo.gl/xJdzsWCvZ9juiyWh8" target="_blank" class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-800 hover:bg-blue-500 rounded-full flex items-center justify-center transition-all duration-300 btn-hover border border-gray-800">
+                            <i class="fas fa-map-marker-alt text-sm sm:text-base"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg sm:text-xl font-semibold mb-8 sm:mb-10 md:mb-12 font-display">Quick Links</h4>
+                    <ul class="space-y-4 sm:space-y-6">
+                        <li><a href="#inventory" class="text-gray-400 hover:text-white transition-colors text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <i class="fas fa-chevron-right text-xs text-racing-red"></i>
+                            <span>Browse Inventory</span>
+                        </a></li>
+                        <li><a href="#brands" class="text-gray-400 hover:text-white transition-colors text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <i class="fas fa-chevron-right text-xs text-racing-red"></i>
+                            <span>Our Brands</span>
+                        </a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <i class="fas fa-chevron-right text-xs text-racing-red"></i>
+                            <span>About Us</span>
+                        </a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition-colors text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <i class="fas fa-chevron-right text-xs text-racing-red"></i>
+                            <span>Contact</span>
+                        </a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg sm:text-xl font-semibold mb-8 sm:mb-10 md:mb-12 font-display">Our Services</h4>
+                    <ul class="space-y-4 sm:space-y-6">
+                        <li class="text-gray-400 text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <div class="w-2 h-2 bg-racing-red rounded-full"></div>
+                            <span>Vehicle Import & Export</span>
+                        </li>
+                        <li class="text-gray-400 text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <div class="w-2 h-2 bg-racing-red rounded-full"></div>
+                            <span>Certification & Documentation</span>
+                        </li>
+                        <li class="text-gray-400 text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <div class="w-2 h-2 bg-racing-red rounded-full"></div>
+                            <span>After-Sales Service</span>
+                        </li>
+                        <li class="text-gray-400 text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <div class="w-2 h-2 bg-racing-red rounded-full"></div>
+                            <span>Financing Assistance</span>
+                        </li>
+                        <li class="text-gray-400 text-base sm:text-lg flex items-center space-x-2 sm:space-x-3">
+                            <div class="w-2 h-2 bg-racing-red rounded-full"></div>
+                            <span>Vehicle Maintenance</span>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <!-- Copyright -->
+            <div class="border-t border-gray-800/30 mt-12 sm:mt-16 md:mt-20 pt-8 sm:pt-10 md:pt-12">
+                <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+                    <div class="mb-4 md:mb-0">
+                        <p class="text-gray-500 text-xs sm:text-sm">&copy; 2026 E. Khawly Motors (EKM). All rights reserved.</p>
+                        <p class="text-gray-500 text-xs sm:text-sm mt-1 sm:mt-2">Dbayeh Highway, Beirut, Lebanon</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" 
+            class="fixed bottom-4 sm:bottom-6 left-4 sm:left-8 bg-charcoal hover:bg-gray-800 text-white p-3 sm:p-4 rounded-full shadow-xl sm:shadow-2xl z-40 transition-all duration-300 btn-hover opacity-0 border border-gray-800">
+        <i class="fas fa-chevron-up text-sm sm:text-base"></i>
+    </button>
+
+    <script>
+        // ========== SANITY CONFIGURATION ==========
+        const SANITY_PROJECT_ID = 'dqmorw69';
+        const SANITY_DATASET = 'production';
+
+        // ========== STATE MANAGEMENT ==========
+        const state = {
+            theme: 'dark',
+            cars: [],
+            filteredCars: [],
+            filters: {
+                searchQuery: '',
+                brand: null,
+            },
+            currentHeroSlide: 0,
+            isMobileMenuOpen: false,
+            isSearchVisible: false,
+            currentModalCar: null,
+            currentGalleryImages: [],
+            currentGalleryIndex: 0,
+            currentFullscreenIndex: 0,
+            carGalleries: {},
+            cart: [],
+            activeBrand: 'all',
+            heroStats: [
+                { value: 4000, label: 'Happy Customers', color: 'gold' },
+                { value: 35, label: 'Years of Excellence', color: 'racing-red' },
+                { value: 4500, label: 'Cars Delivered', color: 'silver' }
+            ],
+            currentHeroStats: 0,
+            heroSlideInterval: null,
+            carGalleryIntervals: {}
+        };
+
+        const fallbackCarData = [];
+
+        const elements = {
+            mobileMenuToggle: document.getElementById('mobileMenuToggle'),
+            mobileMenu: document.getElementById('mobileMenu'),
+            closeMobileMenu: document.getElementById('closeMobileMenu'),
+            searchToggle: document.getElementById('searchToggle'),
+            searchBar: document.getElementById('searchBar'),
+            carSearch: document.getElementById('carSearch'),
+            globalSearch: document.getElementById('globalSearch'),
+            carGrid: document.getElementById('carGrid'),
+            carCount: document.getElementById('carCount'),
+            loadingState: document.getElementById('loadingState'),
+            emptyState: document.getElementById('emptyState'),
+            heroTextSlidesContainer: document.getElementById('heroTextSlides'),
+            heroTextSlides: document.querySelectorAll('.hero-text-slide'),
+            heroStatsSlides: document.querySelectorAll('.hero-stats-slide'),
+            backToTop: document.getElementById('backToTop'),
+            counters: document.querySelectorAll('.counter'),
+            brandFilters: document.querySelectorAll('.brand-filter'),
+            carDetailsModal: document.getElementById('carDetailsModal'),
+            closeModal: document.getElementById('closeModal'),
+            modalCarGallery: document.getElementById('modalCarGallery'),
+            modalGalleryDots: document.getElementById('modalGalleryDots'),
+            modalPrevBtn: document.getElementById('modalPrevBtn'),
+            modalNextBtn: document.getElementById('modalNextBtn'),
+            modalZoomBtn: document.getElementById('modalZoomBtn'),
+            modalCarTitle: document.getElementById('modalCarTitle'),
+            modalCarSubtitle: document.getElementById('modalCarSubtitle'),
+            modalCarYear: document.getElementById('modalCarYear'),
+            modalCarMileage: document.getElementById('modalCarMileage'),
+            modalCarTransmission: document.getElementById('modalCarTransmission'),
+            modalCarFuel: document.getElementById('modalCarFuel'),
+            modalCarEngine: document.getElementById('modalCarEngine'),
+            modalCarHorsepower: document.getElementById('modalCarHorsepower'),
+            modalCarPriceContainer: document.getElementById('modalCarPriceContainer'),
+            modalCarCondition: document.getElementById('modalCarCondition'),
+            modalCarVin: document.getElementById('modalCarVin'),
+            modalCarDescription: document.getElementById('modalCarDescription'),
+            modalCarColor: document.getElementById('modalCarColor'),
+            modalCarDoors: document.getElementById('modalCarDoors'),
+            modalCarSeats: document.getElementById('modalCarSeats'),
+            modalCarSource: document.getElementById('modalCarSource'),
+            modalCarCategory: document.getElementById('modalCarCategory'),
+            modalCarFeatures: document.getElementById('modalCarFeatures'),
+            modalCarDiscountedPrice: document.getElementById('modalCarDiscountedPrice'),
+            fullscreenGallery: document.getElementById('fullscreenGallery'),
+            fullscreenClose: document.getElementById('fullscreenClose'),
+            fullscreenPrev: document.getElementById('fullscreenPrev'),
+            fullscreenNext: document.getElementById('fullscreenNext'),
+            fullscreenImages: document.getElementById('fullscreenImages'),
+            fullscreenDots: document.getElementById('fullscreenDots')
+        };
+
+        let sanityClient;
+        
+        function initializeSanityClient() {
+            try {
+                sanityClient = window.createSanityClient({
+                    projectId: SANITY_PROJECT_ID,
+                    dataset: SANITY_DATASET,
+                    useCdn: true,
+                    apiVersion: '2023-01-01'
+                });
+                console.log('Sanity client initialized successfully');
+                return true;
+            } catch (e) {
+                console.error("Sanity Client Error", e);
+                return false;
+            }
+        }
+
+        // ========== DATA FETCHING ==========
+        async function initData() {
+            console.log('Initializing data from Sanity...');
+            
+            // Show loading state
+            showLoadingState();
+            
+            // Check if we should use Sanity
+            if (SANITY_PROJECT_ID !== 'your_project_id') {
+                // Initialize Sanity client
+                const clientInitialized = initializeSanityClient();
+                
+                if (clientInitialized) {
+                    try {
+                        const carQuery = `*[_type == "car"] | order(featured desc, _createdAt desc) {
+                            _id,
+                            modelName,
+                            year,
+                            price,
+                            discountedPrice,
+                            description,
+                            mileage,
+                            transmission,
+                            fuelType,
+                            "brand": brand->{name, "logo": logo.asset->url},
+                            "category": category->{name},
+                            images[]{asset->{url, metadata{dimensions}}},
+                            featured,
+                            status,
+                            color,
+                            engineSize,
+                            horsepower,
+                            seats,
+                            doors,
+                            features,
+                            condition,
+                            vin,
+                            source
+                        }`;
+                        
+                        const sanityCars = await sanityClient.fetch(carQuery);
+                        
+                        if (sanityCars && sanityCars.length > 0) {
+                            console.log(`Loaded ${sanityCars.length} cars from Sanity`);
+                            
+                            
+                            const transformedCars = sanityCars.map((car, index) => ({
+                                id: car._id || `sanity-${index}`,
+                                brand: car.brand?.name || 'Unknown Brand',
+                                model: car.modelName || 'Unknown Model',
+                                year: car.year || 0,
+                                price: car.price || 0,
+                                discountedPrice: car.discountedPrice || 0,
+                                mileage: car.mileage || 0,
+                                fuelType: car.fuelType || 'Petrol',
+                                transmission: car.transmission || 'Automatic',
+                                horsepower: car.horsepower || 0,
+                                category: car.category?.name || 'Uncategorized',
+                                images: car.images?.map(img => img.asset?.url).filter(url => url) || [],
+                                featured: car.featured || false,
+                                color: car.color || 'Unknown',
+                                description: car.description || 'No description available.',
+                                engineSize: car.engineSize || 0,
+                                seats: car.seats || 5,
+                                doors: car.doors || 4,
+                                features: car.features || [],
+                                condition: car.condition || 'Excellent',
+                                vin: car.vin || 'Not Available',
+                                brandLogo: car.brand?.logo || null,
+                                source: car.source || 'Not specified'
+                            }));
+                            
+                            const sortedTransformedCars = transformedCars.sort((a, b) => {
+                                if (a.featured && !b.featured) return -1;
+                                if (!a.featured && b.featured) return 1;
+                                return 0;
+                            });
+                            
+                            state.cars = sortedTransformedCars;
+                            state.filteredCars = sortedTransformedCars;
+                            
+                            updateCarCount(state.filteredCars.length);
+                            renderCarGrid();
+                            hideLoadingState();
+                            return;
+                        } else {
+                            console.warn('No cars found in Sanity, using fallback data');
+                        }
+                    } catch (error) {
+                        console.error('Error fetching from Sanity:', error);
+                    }
+                }
+            }
+            
+            console.log('Using fallback car data');
+            useFallbackData();
+            updateCarCount(state.filteredCars.length);
+            renderCarGrid();
+            hideLoadingState();
+        }
+
+        function useFallbackData() {
+            const sortedFallbackData = [...fallbackCarData].sort((a, b) => {
+                if (a.featured && !b.featured) return -1;
+                if (!a.featured && b.featured) return 1;
+                return a.id - b.id;
+            });
+            
+            state.cars = sortedFallbackData;
+            state.filteredCars = sortedFallbackData;
+        }
+
+        document.addEventListener('DOMContentLoaded', async () => {
+            console.log('Initializing application...');
+            
+            initEventListeners();
+            initHeroSlider();
+            initAnimations();
+            initModalEventListeners();
+            initFullscreenGallery();
+            initBrandFilters();
+            
+            await initData();
+            
+            console.log('Application initialized successfully');
+        });
+
+        function updateCarCount(count) {
+            if (elements.carCount) {
+                if (state.activeBrand && state.activeBrand !== 'all') {
+                    elements.carCount.textContent = `${count} ${state.activeBrand.toUpperCase()} vehicles available`;
+                } else {
+                    elements.carCount.textContent = `${count} premium vehicles in our collection`;
+                }
+            }
+        }
+
+        function showLoadingState() {
+            if (elements.loadingState) {
+                elements.loadingState.classList.remove('hidden');
+            }
+            if (elements.carGrid) {
+                elements.carGrid.classList.add('hidden');
+            }
+            if (elements.emptyState) {
+                elements.emptyState.classList.add('hidden');
+            }
+        }
+
+        function hideLoadingState() {
+            if (elements.loadingState) {
+                elements.loadingState.classList.add('hidden');
+            }
+            if (elements.carGrid) {
+                elements.carGrid.classList.remove('hidden');
+            }
+        }
+
+        function renderCarGrid() {
+            if (!elements.carGrid) return;
+            
+            elements.carGrid.innerHTML = '';
+            
+            if (state.filteredCars.length === 0) {
+                elements.emptyState.classList.remove('hidden');
+                return;
+            } else {
+                elements.emptyState.classList.add('hidden');
+            }
+            
+            state.filteredCars.forEach(car => {
+                const carCard = createCarCard(car);
+                elements.carGrid.appendChild(carCard);
+            });
+            
+            initializeCarGalleries();
+        }
+
+        function createCarCard(car) {
+            const card = document.createElement('div');
+            card.className = 'car-card glass-effect rounded-xl sm:rounded-2xl overflow-hidden group';
+            
+            const carSafeString = JSON.stringify(car)
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, "\\'")
+                .replace(/`/g, "\\`");
+            
+            const hasDiscount = car.discountedPrice && car.discountedPrice > 0 && car.discountedPrice < car.price;
+            
+            card.innerHTML = `
+                <!-- Image Gallery -->
+                <div class="relative h-64 sm:h-72 overflow-hidden car-gallery group" id="gallery-container-${car.id}">
+                    <div id="gallery-${car.id}" class="relative h-full">
+                        ${car.images && car.images.length > 0 ? 
+                            car.images.map((img, index) => `
+                                <img src="${img}" 
+                                     alt="${car.brand} ${car.model}"
+                                     class="gallery-image ${index === 0 ? 'active' : ''}"
+                                     loading="lazy">
+                            `).join('') : 
+                            `<div class="w-full h-full bg-gradient-to-br from-charcoal to-deep-black flex items-center justify-center">
+                                <i class="fas fa-car text-4xl sm:text-5xl text-gray-700"></i>
+                            </div>`
+                        }
+                    </div>
+                    
+                    ${car.images && car.images.length > 1 ? `
+                        <div class="gallery-dots" id="dots-${car.id}">
+                            ${car.images.map((_, index) => `
+                                <button class="gallery-dot ${index === 0 ? 'active' : ''}" 
+                                        data-index="${index}"
+                                        onclick="setCarGalleryImage('${car.id}', ${index})"></button>
+                            `).join('')}
+                        </div>
+                    ` : ''}
+                    
+                    <!-- Navigation Arrows -->
+                    ${car.images && car.images.length > 1 ? `
+                        <button class="gallery-nav-btn prev"
+                                onclick="navigateCarGallery('${car.id}', -1)">
+                            <i class="fas fa-chevron-left text-sm"></i>
+                        </button>
+                        <button class="gallery-nav-btn next"
+                                onclick="navigateCarGallery('${car.id}', 1)">
+                            <i class="fas fa-chevron-right text-sm"></i>
+                        </button>
+                    ` : ''}
+                    
+                    <!-- Zoom Button -->
+                    ${car.images && car.images.length > 0 ? `
+                        <button class="gallery-nav-btn absolute top-3 sm:top-4 right-3 sm:right-4 opacity-0 group-hover:opacity-100 transition-opacity"
+                                onclick="openCarFullscreenGallery('${car.id}')">
+                            <i class="fas fa-expand text-sm"></i>
+                        </button>
+                    ` : ''}
+                    
+                    <!-- Badges -->
+                    <div class="absolute top-4 sm:top-6 left-4 sm:left-6 flex flex-col space-y-2 sm:space-y-3">
+                        ${car.featured ? `
+                            <div class="bg-gradient-to-r from-racing-red to-red-800 text-white px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs font-semibold shadow-lg tracking-wider uppercase">
+                                Featured
+                            </div>
+                        ` : ''}
+                        <div class="flex items-center space-x-2 sm:space-x-3 bg-black/70 backdrop-blur-sm text-white px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs font-semibold border border-white/10">
+                            ${car.brandLogo ? `
+                                <img src="${car.brandLogo}" alt="${car.brand}" class="w-4 h-4 sm:w-5 sm:h-5 object-contain">
+                            ` : ''}
+                            <span class="tracking-wider">${car.year}</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Discount Badge -->
+                    ${hasDiscount ? `
+                        <div class="absolute top-4 sm:top-6 right-4 sm:right-6 sale-badge text-white px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-xs font-semibold shadow-lg tracking-wider uppercase">
+                            Limited Time Sale
+                        </div>
+                    ` : ''}
+                </div>
+                
+                <!-- Car Details -->
+                <div class="p-4 sm:p-6 md:p-8">
+                    <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start mb-4 sm:mb-6 gap-3 sm:gap-0">
+                        <div class="flex-1">
+                            <h3 class="text-xl sm:text-2xl font-bold mb-1 sm:mb-2 font-display">${car.brand} ${car.model}</h3>
+                            <p class="text-gray-400 tracking-wide text-sm sm:text-base">${car.category}</p>
+                        </div>
+                        <div class="text-left sm:text-right">
+                            ${hasDiscount ? `
+                                <div class="flex flex-col items-end">
+                                    <span class="text-lg line-through text-gray-400 original-price strikethrough">${formatCurrency(car.price)}</span>
+                                    <span class="text-2xl sm:text-3xl font-bold text-racing-red font-display discounted-price">${formatCurrency(car.discountedPrice)}</span>
+                                </div>
+                            ` : `
+                                <p class="text-2xl sm:text-3xl font-bold text-racing-red font-display">${formatCurrency(car.price)}</p>
+                            `}
+                        </div>
+                    </div>
+                    
+                    <!-- Specifications -->
+                    <div class="grid grid-cols-2 gap-3 sm:gap-4 md:gap-5 mb-6 sm:mb-8">
+                        <div class="flex items-center space-x-3 sm:space-x-4">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-900/50 rounded-lg sm:rounded-xl flex items-center justify-center border border-gray-800">
+                                <i class="fas fa-tachometer-alt text-gray-400 text-sm sm:text-base"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Mileage</p>
+                                <p class="font-medium text-base sm:text-lg">${formatNumber(car.mileage)} km</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 sm:space-x-4">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-900/50 rounded-lg sm:rounded-xl flex items-center justify-center border border-gray-800">
+                                <i class="fas fa-gas-pump text-gray-400 text-sm sm:text-base"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Fuel</p>
+                                <p class="font-medium text-base sm:text-lg">${car.fuelType || 'N/A'}</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 sm:space-x-4">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-900/50 rounded-lg sm:rounded-xl flex items-center justify-center border border-gray-800">
+                                <i class="fas fa-cog text-gray-400 text-sm sm:text-base"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Transmission</p>
+                                <p class="font-medium text-base sm:text-lg">${car.transmission || 'N/A'}</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 sm:space-x-4">
+                            <div class="w-10 h-10 sm:w-12 sm:h-12 bg-gray-900/50 rounded-lg sm:rounded-xl flex items-center justify-center border border-gray-800">
+                                <i class="fas fa-horse-head text-gray-400 text-sm sm:text-base"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Power</p>
+                                <p class="font-medium text-base sm:text-lg">${car.horsepower ? car.horsepower + ' HP' : 'N/A'}</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Action Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+                        <button onclick="openCarDetailsModalFromCard('${car.id}')" 
+                                class="flex-1 bg-gray-800 hover:bg-gray-700 text-white py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold flex items-center justify-center space-x-2 sm:space-x-3 transition-all duration-300 btn-hover border border-gray-800 tracking-wide text-sm sm:text-base">
+                            <i class="fas fa-info-circle"></i>
+                            <span>View Details</span>
+                        </button>
+                        <button onclick="inquiryWhatsApp('${car.brand}', '${car.model}', '${car.year}', '${car.price}')" 
+                                class="flex-1 bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white py-3 sm:py-4 rounded-lg sm:rounded-xl font-semibold flex items-center justify-center space-x-2 sm:space-x-3 transition-all duration-300 btn-hover tracking-wide text-sm sm:text-base">
+                            <i class="fab fa-whatsapp text-lg sm:text-xl"></i>
+                            <span>Inquire</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+            return card;
+        }
+
+        function initializeCarGalleries() {
+
+            Object.values(state.carGalleryIntervals).forEach(interval => clearInterval(interval));
+            state.carGalleryIntervals = {};
+            
+            state.filteredCars.forEach(car => {
+                if (car.images && car.images.length > 1) {
+                    const galleryId = `gallery-${car.id}`;
+                    
+                    state.carGalleryIntervals[car.id] = setInterval(() => {
+                        navigateCarGallery(car.id, 1);
+                    }, 5000);
+                    
+                    const galleryContainer = document.getElementById(`gallery-container-${car.id}`);
+                    if (galleryContainer) {
+                        galleryContainer.addEventListener('mouseenter', () => {
+                            if (state.carGalleryIntervals[car.id]) {
+                                clearInterval(state.carGalleryIntervals[car.id]);
+                            }
+                        });
+                        
+                        galleryContainer.addEventListener('mouseleave', () => {
+                            if (car.images && car.images.length > 1) {
+                                state.carGalleryIntervals[car.id] = setInterval(() => {
+                                    navigateCarGallery(car.id, 1);
+                                }, 5000);
+                            }
+                        });
+                        
+                        galleryContainer.addEventListener('touchstart', () => {
+                            if (state.carGalleryIntervals[car.id]) {
+                                clearInterval(state.carGalleryIntervals[car.id]);
+                            }
+                        });
+                        
+                        galleryContainer.addEventListener('touchend', () => {
+                            if (car.images && car.images.length > 1) {
+                                setTimeout(() => {
+                                    state.carGalleryIntervals[car.id] = setInterval(() => {
+                                        navigateCarGallery(car.id, 1);
+                                    }, 5000);
+                                }, 3000);
+                            }
+                        });
+                    }
+                }
+            });
+        }
+
+        function openCarDetailsModal(car) {
+            console.log('Opening car details modal for:', car);
+            state.currentModalCar = car;
+            
+            if (elements.modalCarTitle) elements.modalCarTitle.textContent = `${car.brand} ${car.model}`;
+            if (elements.modalCarSubtitle) elements.modalCarSubtitle.textContent = `${car.year} • ${car.category}`;
+            if (elements.modalCarYear) elements.modalCarYear.textContent = car.year;
+            if (elements.modalCarMileage) elements.modalCarMileage.textContent = formatNumber(car.mileage) + ' km';
+            if (elements.modalCarTransmission) elements.modalCarTransmission.textContent = car.transmission || 'N/A';
+            if (elements.modalCarFuel) elements.modalCarFuel.textContent = car.fuelType || 'N/A';
+            if (elements.modalCarEngine) elements.modalCarEngine.textContent = car.engineSize ? `${car.engineSize}L` : 'N/A';
+            if (elements.modalCarHorsepower) elements.modalCarHorsepower.textContent = car.horsepower ? `${car.horsepower} HP` : 'N/A';
+            if (elements.modalCarCondition) elements.modalCarCondition.textContent = car.condition || 'Excellent';
+            if (elements.modalCarVin) elements.modalCarVin.textContent = car.vin || 'Not Available';
+            if (elements.modalCarDescription) elements.modalCarDescription.textContent = car.description || 'No description available.';
+            if (elements.modalCarColor) elements.modalCarColor.textContent = car.color || 'N/A';
+            if (elements.modalCarDoors) elements.modalCarDoors.textContent = car.doors || 'N/A';
+            if (elements.modalCarSeats) elements.modalCarSeats.textContent = car.seats || 'N/A';
+            if (elements.modalCarCategory) elements.modalCarCategory.textContent = car.category || 'N/A';
+            if (elements.modalCarSource) elements.modalCarSource.textContent = car.source || 'Not specified';
+            if (elements.modalCarDiscountedPrice) {
+                elements.modalCarDiscountedPrice.textContent = car.discountedPrice && car.discountedPrice > 0 ? 
+                    formatCurrency(car.discountedPrice) : 'No discount';
+            }
+            
+            if (elements.modalCarPriceContainer) {
+                const hasDiscount = car.discountedPrice && car.discountedPrice > 0 && car.discountedPrice < car.price;
+                
+                if (hasDiscount) {
+                    elements.modalCarPriceContainer.innerHTML = `
+                        <div class="flex flex-col">
+                            <div class="flex items-center space-x-4 mb-2">
+                                <div>
+                                    <p class="text-2xl sm:text-3xl md:text-4xl font-bold text-racing-red font-display">${formatCurrency(car.discountedPrice)}</p>
+                                    <p class="text-lg line-through text-gray-400">${formatCurrency(car.price)}</p>
+                                </div>
+                                <span class="inline-block px-3 sm:px-4 py-1 sm:py-1.5 bg-racing-red/20 text-racing-red rounded-full text-xs sm:text-sm font-medium">Sale</span>
+                            </div>
+                            <p class="text-sm text-green-400">Save ${formatCurrency(car.price - car.discountedPrice)}!</p>
+                        </div>
+                    `;
+                } else {
+                    elements.modalCarPriceContainer.innerHTML = `<p class="text-2xl sm:text-3xl md:text-4xl font-bold text-racing-red font-display">${formatCurrency(car.price)}</p>`;
+                }
+            }
+            
+            if (elements.modalCarFeatures) {
+                elements.modalCarFeatures.innerHTML = '';
+                if (car.features && car.features.length > 0) {
+                    car.features.forEach(feature => {
+                        const featureElement = document.createElement('span');
+                        featureElement.className = 'bg-gray-800/50 text-gray-300 px-3 py-2 rounded-lg text-xs sm:text-sm border border-gray-800';
+                        featureElement.textContent = feature;
+                        elements.modalCarFeatures.appendChild(featureElement);
+                    });
+                }
+            }
+            
+            const galleryContainer = document.getElementById('modalCarGallery');
+            if (galleryContainer) {
+                galleryContainer.innerHTML = '';
+                
+                if (car.images && car.images.length > 0) {
+                    car.images.forEach((img, index) => {
+                        const imgElement = document.createElement('img');
+                        imgElement.src = img;
+                        imgElement.alt = `Car image ${index + 1}`;
+                        imgElement.className = `gallery-image ${index === 0 ? 'active' : ''}`;
+                        galleryContainer.appendChild(imgElement);
+                    });
+                } else {
+                    galleryContainer.innerHTML = `
+                        <div class="w-full h-full bg-gradient-to-br from-charcoal to-deep-black flex items-center justify-center rounded-xl sm:rounded-2xl">
+                            <i class="fas fa-car text-4xl sm:text-5xl text-gray-700"></i>
+                        </div>
+                    `;
+                }
+            }
+            
+            const dotsContainer = document.getElementById('modalGalleryDots');
+            if (dotsContainer) {
+                dotsContainer.innerHTML = '';
+                if (car.images && car.images.length > 1) {
+                    car.images.forEach((_, index) => {
+                        const dot = document.createElement('button');
+                        dot.className = `gallery-dot ${index === 0 ? 'active' : ''}`;
+                        dot.addEventListener('click', () => {
+                            setGalleryImage(index, 'modalCarGallery');
+                        });
+                        dotsContainer.appendChild(dot);
+                    });
+                }
+            }
+            
+            if (elements.carDetailsModal) {
+                elements.carDetailsModal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+            
+            console.log('Modal opened successfully');
+        }
+
+        function openCarDetailsModalFromCard(carId) {
+            console.log('Opening modal for car ID:', carId);
+            const car = state.cars.find(c => c.id.toString() === carId.toString());
+            if (car) {
+                openCarDetailsModal(car);
+            } else {
+                console.error('Car not found with ID:', carId);
+            }
+        }
+
+        function closeCarDetailsModal() {
+            if (elements.carDetailsModal) {
+                elements.carDetailsModal.classList.add('hidden');
+                document.body.style.overflow = '';
+                state.currentModalCar = null;
+            }
+        }
+
+        function initHeroSlider() {
+            state.heroSlideInterval = setInterval(nextHeroSlide, 5000);
+        }
+
+        function nextHeroSlide() {
+            const nextIndex = (state.currentHeroSlide + 1) % elements.heroTextSlides.length;
+            goToHeroSlide(nextIndex);
+        }
+
+        function goToHeroSlide(index) {
+    
+            elements.heroTextSlides[state.currentHeroSlide]?.classList.remove('active');
+            elements.heroStatsSlides[state.currentHeroSlide]?.classList.remove('active');
+            
+            state.currentHeroSlide = index;
+            
+            elements.heroTextSlides[index]?.classList.add('active');
+            elements.heroStatsSlides[index]?.classList.add('active');
+            
+            const currentStatsSlide = elements.heroStatsSlides[index];
+            if (currentStatsSlide) {
+                const counter = currentStatsSlide.querySelector('.counter');
+                if (counter) {
+                    const target = parseInt(counter.getAttribute('data-target') || '0');
+                    animateCounter(counter, target, 1500);
+                }
+            }
+        }
+
+        function handleSearch(e) {
+            state.filters.searchQuery = e.target.value.toLowerCase();
+            filterCars();
+        }
+
+        function filterCars() {
+            let filtered = [...state.cars];
+            
+            if (state.filters.searchQuery) {
+                const query = state.filters.searchQuery.toLowerCase();
+                filtered = filtered.filter(car => 
+                    car.brand.toLowerCase().includes(query) ||
+                    car.model.toLowerCase().includes(query) ||
+                    car.year.toString().includes(query) ||
+                    car.category.toLowerCase().includes(query) ||
+                    (car.features && car.features.some(feature => 
+                        feature.toLowerCase().includes(query)
+                    ))
+                );
+            }
+            
+            if (state.activeBrand && state.activeBrand !== 'all') {
+                filtered = filtered.filter(car => 
+                    car.brand.toLowerCase().includes(state.activeBrand.toLowerCase())
+                );
+            }
+
+            filtered.sort((a, b) => {
+                if (a.featured && !b.featured) return -1;
+                if (!a.featured && b.featured) return 1;
+                return 0; 
+            });
+
+            state.filteredCars = filtered;
+            updateCarCount(filtered.length);
+            renderCarGrid();
+        }
+
+        function initBrandFilters() {
+            elements.brandFilters?.forEach(brand => {
+                brand.addEventListener('click', () => {
+                    const brandName = brand.getAttribute('data-brand');
+                    setBrandFilter(brandName);
+                });
+            });
+        }
+
+        function setBrandFilter(brandName) {
+            state.activeBrand = brandName;
+            
+            elements.brandFilters?.forEach(brand => {
+                const btnBrandName = brand.getAttribute('data-brand');
+                if (btnBrandName === brandName) {
+                    brand.classList.add('active');
+                    brand.classList.remove('glass-effect');
+                } else {
+                    brand.classList.remove('active');
+                    brand.classList.add('glass-effect');
+                }
+            });
+            
+            filterCars();
+            
+            setTimeout(() => {
+                const inventoryElement = document.getElementById('inventory');
+                if (inventoryElement) {
+                    inventoryElement.scrollIntoView({ 
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            }, 100);
+        }
+
+        function clearAllFilters() {
+            state.filters.searchQuery = '';
+            state.activeBrand = 'all';
+            
+            if (elements.carSearch) elements.carSearch.value = '';
+            if (elements.globalSearch) elements.globalSearch.value = '';
+            
+            elements.brandFilters?.forEach(brand => {
+                brand.classList.remove('active');
+                brand.classList.add('glass-effect');
+            });
+            
+            const allBrandsBtn = document.querySelector('.brand-filter[data-brand="all"]');
+            if (allBrandsBtn) {
+                allBrandsBtn.classList.add('active');
+                allBrandsBtn.classList.remove('glass-effect');
+            }
+        
+            filterCars();
+        }
+
+        function initEventListeners() {
+
+            elements.mobileMenuToggle?.addEventListener('click', () => toggleMobileMenu(true));
+            elements.closeMobileMenu?.addEventListener('click', () => toggleMobileMenu(false));
+            
+            elements.searchToggle?.addEventListener('click', toggleSearchBar);
+            elements.carSearch?.addEventListener('input', debounce(handleSearch, 300));
+            elements.globalSearch?.addEventListener('input', debounce(handleSearch, 300));
+            
+            elements.backToTop?.addEventListener('click', scrollToTop);
+            
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    toggleMobileMenu(false);
+                    closeCarDetailsModal();
+                    closeFullscreenGallery();
+                }
+            });
+            
+            document.addEventListener('click', (e) => {
+                if (state.isMobileMenuOpen && 
+                    elements.mobileMenu && 
+                    !elements.mobileMenu.contains(e.target) && 
+                    elements.mobileMenuToggle && 
+                    !elements.mobileMenuToggle.contains(e.target)) {
+                    toggleMobileMenu(false);
+                }
+                
+                if (state.currentModalCar && 
+                    e.target === elements.carDetailsModal) {
+                    closeCarDetailsModal();
+                }
+                
+                if (elements.fullscreenGallery.classList.contains('active') &&
+                    e.target === elements.fullscreenGallery) {
+                    closeFullscreenGallery();
+                }
+            });
+            
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    if (state.isMobileMenuOpen) {
+                        toggleMobileMenu(false);
+                    }
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        e.preventDefault();
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+            
+            window.addEventListener('scroll', handleScroll);
+            
+            window.addEventListener('resize', debounce(handleResize, 250));
+        }
+
+        function handleResize() {
+            if (state.filteredCars.length > 0) {
+                initializeCarGalleries();
+            }
+        }
+
+        function initModalEventListeners() {
+            elements.closeModal?.addEventListener('click', closeCarDetailsModal);
+            
+            elements.modalPrevBtn?.addEventListener('click', () => navigateModalGallery(-1));
+            elements.modalNextBtn?.addEventListener('click', () => navigateModalGallery(1));
+            elements.modalZoomBtn?.addEventListener('click', openFullscreenGalleryFromModal);
+        }
+
+        function initFullscreenGallery() {
+            if (elements.fullscreenClose) {
+                elements.fullscreenClose.addEventListener('click', closeFullscreenGallery);
+            }
+            
+            if (elements.fullscreenPrev) {
+                elements.fullscreenPrev.addEventListener('click', () => navigateFullscreenGallery(-1));
+            }
+            
+            if (elements.fullscreenNext) {
+                elements.fullscreenNext.addEventListener('click', () => navigateFullscreenGallery(1));
+            }
+            
+            document.addEventListener('keydown', (e) => {
+                if (elements.fullscreenGallery.classList.contains('active')) {
+                    if (e.key === 'ArrowLeft') {
+                        navigateFullscreenGallery(-1);
+                    } else if (e.key === 'ArrowRight') {
+                        navigateFullscreenGallery(1);
+                    } else if (e.key === 'Escape') {
+                        closeFullscreenGallery();
+                    }
+                }
+            });
+        }
+
+        function setGalleryImage(index, containerId) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+            
+            const images = container.querySelectorAll('.gallery-image');
+            const dots = container.parentElement.querySelectorAll('.gallery-dot');
+            
+            images.forEach(img => img.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            if (images[index]) {
+                images[index].classList.add('active');
+            }
+            if (dots[index]) {
+                dots[index].classList.add('active');
+            }
+        }
+
+        function navigateGallery(direction, containerId) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+            
+            const images = container.querySelectorAll('.gallery-image');
+            if (images.length <= 1) return;
+            
+            let currentIndex = 0;
+            images.forEach((img, index) => {
+                if (img.classList.contains('active')) {
+                    currentIndex = index;
+                }
+            });
+            
+            let newIndex = (currentIndex + direction + images.length) % images.length;
+            setGalleryImage(newIndex, containerId);
+        }
+
+        function navigateModalGallery(direction) {
+            if (!state.currentModalCar) return;
+            navigateGallery(direction, 'modalCarGallery');
+        }
+
+        function openFullscreenGallery(images, startIndex = 0) {
+            if (!images || images.length === 0) return;
+            
+            state.currentGalleryImages = images;
+            state.currentFullscreenIndex = startIndex;
+            
+            elements.fullscreenImages.innerHTML = '';
+            elements.fullscreenDots.innerHTML = '';
+            
+            images.forEach((img, index) => {
+                const imgElement = document.createElement('img');
+                imgElement.src = img;
+                imgElement.alt = `Fullscreen image ${index + 1}`;
+                imgElement.className = `fullscreen-image ${index === startIndex ? 'active' : ''}`;
+                elements.fullscreenImages.appendChild(imgElement);
+            });
+            
+            if (images.length > 1) {
+                images.forEach((_, index) => {
+                    const dot = document.createElement('button');
+                    dot.className = `fullscreen-dot ${index === startIndex ? 'active' : ''}`;
+                    dot.addEventListener('click', () => {
+                        setFullscreenImage(index);
+                    });
+                    elements.fullscreenDots.appendChild(dot);
+                });
+            }
+            
+            elements.fullscreenGallery.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openFullscreenGalleryFromModal() {
+            if (!state.currentModalCar) return;
+            
+            const container = document.getElementById('modalCarGallery');
+            const images = container.querySelectorAll('.gallery-image');
+            const currentIndex = Array.from(images).findIndex(img => img.classList.contains('active'));
+            
+            const imageUrls = Array.from(images).map(img => img.src);
+            openFullscreenGallery(imageUrls, currentIndex);
+        }
+
+        function closeFullscreenGallery() {
+            elements.fullscreenGallery.classList.remove('active');
+            document.body.style.overflow = '';
+            state.currentGalleryImages = [];
+            state.currentFullscreenIndex = 0;
+        }
+
+        function setFullscreenImage(index) {
+            const images = elements.fullscreenImages.querySelectorAll('.fullscreen-image');
+            const dots = elements.fullscreenDots.querySelectorAll('.fullscreen-dot');
+            
+            if (!images[index]) return;
+            
+            images.forEach(img => img.classList.remove('active'));
+            if (dots.length > 0) {
+                dots.forEach(dot => dot.classList.remove('active'));
+            }
+            
+            images[index].classList.add('active');
+            if (dots[index]) {
+                dots[index].classList.add('active');
+            }
+            
+            state.currentFullscreenIndex = index;
+        }
+
+        function navigateFullscreenGallery(direction) {
+            if (state.currentGalleryImages.length <= 1) return;
+            
+            const newIndex = (state.currentFullscreenIndex + direction + state.currentGalleryImages.length) % state.currentGalleryImages.length;
+            setFullscreenImage(newIndex);
+        }
+
+        function toggleMobileMenu(open) {
+            state.isMobileMenuOpen = open;
+            if (open) {
+                elements.mobileMenu?.classList.add('open');
+                document.body.style.overflow = 'hidden';
+            } else {
+                elements.mobileMenu?.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+        }
+
+        function toggleSearchBar() {
+            state.isSearchVisible = !state.isSearchVisible;
+            if (elements.searchBar) {
+                if (state.isSearchVisible) {
+                    elements.searchBar.classList.remove('hidden');
+                    setTimeout(() => {
+                        elements.searchBar.classList.add('animate-slide-up');
+                        if (elements.globalSearch) elements.globalSearch.focus();
+                    }, 10);
+                } else {
+                    elements.searchBar.classList.remove('animate-slide-up');
+                    setTimeout(() => {
+                        elements.searchBar.classList.add('hidden');
+                    }, 300);
+                }
+            }
+        }
+
+        function inquiryWhatsApp(brand, model, year, price) {
+            const message = `Hello EKM Motors, I am interested in the ${brand} ${model} (${year}) priced at ${formatCurrency(price)}. Could you please provide more information?`;
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappUrl = `https://wa.me/96103595866?text=${encodedMessage}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        function inquiryWhatsAppFromModal() {
+            if (!state.currentModalCar) return;
+            inquiryWhatsApp(state.currentModalCar.brand, state.currentModalCar.model, state.currentModalCar.year, state.currentModalCar.price);
+        }
+
+        function initAnimations() {
+            elements.counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target') || '0');
+                animateCounter(counter, target, 2000);
+            });
+        }
+
+        function animateCounter(element, target, duration) {
+            let start = 0;
+            const increment = target / (duration / 16);
+            const originalText = element.textContent;
+            
+            const updateCounter = () => {
+                start += increment;
+                if (start >= target) {
+                    element.textContent = target + (originalText.includes('+') ? '+' : '');
+                    return;
+                }
+                element.textContent = Math.floor(start) + (originalText.includes('+') ? '+' : '');
+                requestAnimationFrame(updateCounter);
+            };
+            
+            updateCounter();
+        }
+
+        function handleScroll() {
+            if (elements.backToTop) {
+                if (window.scrollY > 500) {
+                    elements.backToTop.classList.remove('opacity-0');
+                    elements.backToTop.classList.add('opacity-100');
+                } else {
+                    elements.backToTop.classList.remove('opacity-100');
+                    elements.backToTop.classList.add('opacity-0');
+                }
+            }
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function debounce(func, wait) {
+            let timeout;
+            return function executedFunction(...args) {
+                const later = () => {
+                    clearTimeout(timeout);
+                    func(...args);
+                };
+                clearTimeout(timeout);
+                timeout = setTimeout(later, wait);
+            };
+        }
+
+        function formatCurrency(amount) {
+            return new Intl.NumberFormat('en-US', {
+                style: 'currency',
+                currency: 'USD',
+                minimumFractionDigits: 0,
+                maximumFractionDigits: 0
+            }).format(amount);
+        }
+
+        function formatNumber(num) {
+            if (!num && num !== 0) return 'N/A';
+            return new Intl.NumberFormat('en-US').format(num);
+        }
+
+        window.inquiryWhatsApp = inquiryWhatsApp;
+        window.inquiryWhatsAppFromModal = inquiryWhatsAppFromModal;
+        window.scrollToTop = scrollToTop;
+        window.openCarDetailsModal = openCarDetailsModal;
+        window.openCarDetailsModalFromCard = openCarDetailsModalFromCard;
+        window.closeCarDetailsModal = closeCarDetailsModal;
+        window.clearAllFilters = clearAllFilters;
+        window.setCarGalleryImage = (carId, index) => {
+            const container = document.getElementById(`gallery-${carId}`);
+            if (!container) return;
+            
+            const images = container.querySelectorAll('.gallery-image');
+            const dots = document.getElementById(`dots-${carId}`);
+            
+            images.forEach(img => img.classList.remove('active'));
+            if (dots) {
+                dots.querySelectorAll('.gallery-dot').forEach(dot => dot.classList.remove('active'));
+            }
+            
+            if (images[index]) images[index].classList.add('active');
+            if (dots && dots.querySelectorAll('.gallery-dot')[index]) {
+                dots.querySelectorAll('.gallery-dot')[index].classList.add('active');
+            }
+        };
+        
+        window.navigateCarGallery = (carId, direction) => {
+            const container = document.getElementById(`gallery-${carId}`);
+            if (!container) return;
+            
+            const images = container.querySelectorAll('.gallery-image');
+            if (images.length <= 1) return;
+            
+            let currentIndex = 0;
+            images.forEach((img, index) => {
+                if (img.classList.contains('active')) {
+                    currentIndex = index;
+                }
+            });
+            
+            let newIndex = (currentIndex + direction + images.length) % images.length;
+            window.setCarGalleryImage(carId, newIndex);
+        };
+        
+        window.openCarFullscreenGallery = (carId) => {
+            const car = state.cars.find(c => c.id.toString() === carId.toString());
+            if (!car || !car.images || car.images.length === 0) return;
+            
+            const container = document.getElementById(`gallery-${carId}`);
+            if (!container) return;
+            
+            const currentIndex = Array.from(container.querySelectorAll('.gallery-image'))
+                .findIndex(img => img.classList.contains('active'));
+            
+            openFullscreenGallery(car.images, currentIndex);
+        };
+    </script>
+</body>
+</html>
